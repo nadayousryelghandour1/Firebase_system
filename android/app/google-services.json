@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "754793478282",
+    "project_id": "itiproject-5d068",
+    "storage_bucket": "itiproject-5d068.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:754793478282:android:d424988d66b05516301573",
+        "android_client_info": {
+          "package_name": "com.example.chat_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "754793478282-7cqehld6hvd6ftlpddev5e52bfdqn6gc.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC8_NhZ5sMwjvPC8-5Svfo4PeFYDOGZe1M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "754793478282-7cqehld6hvd6ftlpddev5e52bfdqn6gc.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "754793478282-ckbdl63nr80grfbik3ag0l738phucs17.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.chatApp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
